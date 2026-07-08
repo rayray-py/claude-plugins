@@ -10,6 +10,9 @@ through an optional adapter config (or runs generically without one).
 - **ux-spec-review** — evidence-based UX review of a feature/product spec's
   flows, screens, and states before implementation. See
   [plugins/ux-spec-review/README.md](plugins/ux-spec-review/README.md).
+- **conventional-commits** — split pending changes into atomic, single-concern
+  commits and write a Conventional Commits v1.0.0 message for each. See
+  [plugins/conventional-commits/README.md](plugins/conventional-commits/README.md).
 
 ## Use it
 

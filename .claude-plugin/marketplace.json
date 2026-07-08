@@ -12,6 +12,13 @@
       "description": "Evidence-based UX review of a feature/product spec's flows, screens, and states before implementation. Project-agnostic; binds to a project via an optional adapter config.",
       "version": "1.0.0",
       "keywords": ["ux", "spec-review", "design-review", "usability", "product"]
+    },
+    {
+      "name": "conventional-commits",
+      "source": "./plugins/conventional-commits",
+      "description": "Split pending changes into atomic, single-concern commits and write a Conventional Commits v1.0.0 message for each. Project-agnostic; honors the repo's existing commit config and history.",
+      "version": "1.0.0",
+      "keywords": ["git", "commit", "conventional-commits", "changelog", "semver"]
     }
   ]
 }

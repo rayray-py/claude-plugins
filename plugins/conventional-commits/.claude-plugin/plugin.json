@@ -1,0 +1,11 @@
+{
+  "name": "conventional-commits",
+  "displayName": "Conventional Commits",
+  "version": "1.0.0",
+  "description": "Split pending git changes into atomic, single-concern commits and write a Conventional Commits v1.0.0 message for each. Project-agnostic; honors a repo's existing commit configuration and history when present.",
+  "author": {
+    "name": "ray"
+  },
+  "keywords": ["git", "commit", "conventional-commits", "changelog", "semver"],
+  "license": "MIT"
+}
