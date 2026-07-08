@@ -1,6 +1,6 @@
 {
   "name": "catnap-plugins",
-  "description": "Catnap's internal Claude Code plugin catalog — reusable, project-agnostic skills.",
+  "description": "A catalog of reusable, project-agnostic Claude Code skills. Not tied to any specific app, company, or framework.",
   "owner": {
     "name": "ray",
     "email": "asirei1012@gmail.com"

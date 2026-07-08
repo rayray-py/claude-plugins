@@ -12,7 +12,7 @@ UX, and current Apple HIG / Material guidance.
 ## Install
 
 ```
-/plugin marketplace add /path/to/catnap-plugins     # or a git URL once pushed
+/plugin marketplace add https://github.com/rayray-py/claude-plugins
 /plugin install ux-spec-review@catnap-plugins
 ```
 
