@@ -1,0 +1,17 @@
+{
+  "name": "catnap-plugins",
+  "description": "Catnap's internal Claude Code plugin catalog — reusable, project-agnostic skills.",
+  "owner": {
+    "name": "ray",
+    "email": "asirei1012@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "ux-spec-review",
+      "source": "./plugins/ux-spec-review",
+      "description": "Evidence-based UX review of a feature/product spec's flows, screens, and states before implementation. Project-agnostic; binds to a project via an optional adapter config.",
+      "version": "1.0.0",
+      "keywords": ["ux", "spec-review", "design-review", "usability", "product"]
+    }
+  ]
+}
