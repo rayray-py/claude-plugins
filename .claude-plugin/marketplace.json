@@ -1,5 +1,5 @@
 {
-  "name": "catnap-plugins",
+  "name": "ray-plugins",
   "description": "A catalog of reusable, project-agnostic Claude Code skills. Not tied to any specific app, company, or framework.",
   "owner": {
     "name": "ray",

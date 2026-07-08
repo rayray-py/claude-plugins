@@ -13,7 +13,7 @@ UX, and current Apple HIG / Material guidance.
 
 ```
 /plugin marketplace add https://github.com/rayray-py/claude-plugins
-/plugin install ux-spec-review@catnap-plugins
+/plugin install ux-spec-review@ray-plugins
 ```
 
 Invoke (plugin skills are namespaced):

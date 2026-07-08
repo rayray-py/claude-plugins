@@ -1,4 +1,4 @@
-# catnap-plugins
+# ray-plugins
 
 A Claude Code plugin marketplace of reusable, project-agnostic skills — install
 them into any repo instead of copying a skill per project. Nothing here is tied
@@ -18,11 +18,11 @@ through an optional adapter config (or runs generically without one).
 /plugin marketplace add https://github.com/rayray-py/claude-plugins
 
 # install a plugin from it
-/plugin install ux-spec-review@catnap-plugins
+/plugin install ux-spec-review@ray-plugins
 
 # update later
-/plugin marketplace update catnap-plugins
-/plugin update ux-spec-review@catnap-plugins
+/plugin marketplace update ray-plugins
+/plugin update ux-spec-review@ray-plugins
 ```
 
 ## Layout
