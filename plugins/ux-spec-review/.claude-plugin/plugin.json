@@ -1,7 +1,7 @@
 {
   "name": "ux-spec-review",
   "displayName": "UX Spec Review",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Review a feature or product spec's flows, screens, and states against an evidence-based UX checklist (AI-agent behavior, mobile ergonomics, growth/onboarding, platform fidelity, foundational usability) before implementation. Project-agnostic; binds to a project via an optional adapter config.",
   "author": {
     "name": "ray"

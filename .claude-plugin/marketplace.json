@@ -10,7 +10,7 @@
       "name": "ux-spec-review",
       "source": "./plugins/ux-spec-review",
       "description": "Evidence-based UX review of a feature/product spec's flows, screens, and states before implementation. Project-agnostic; binds to a project via an optional adapter config.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "keywords": ["ux", "spec-review", "design-review", "usability", "product"]
     },
     {

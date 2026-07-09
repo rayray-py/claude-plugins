@@ -44,25 +44,34 @@ sibling skills, defer to them by name; otherwise stay in your lane and say so.
 1. **The checklist** —
    `${CLAUDE_PLUGIN_ROOT}/skills/ux-spec-review/rules/ux-review-checklist.md`.
    The review protocol and per-dimension checks. **Always load.**
-2. **The project adapter** — look under `${CLAUDE_PROJECT_DIR}` for, in order:
+2. **The bundled knowledge base** —
+   `${CLAUDE_PLUGIN_ROOT}/skills/ux-spec-review/knowledge/*.md`. The deep,
+   citable UX evidence behind the checklist (AI-native agent patterns, mobile
+   patterns, growth/onboarding, platform guidelines, foundational principles),
+   each claim tagged with its verification status and refuted claims called out.
+   **Load selectively** — pull the doc(s) relevant to the issues under review to
+   justify a finding, not all of them by default.
+3. **The project adapter** — look under `${CLAUDE_PROJECT_DIR}` for, in order:
    `.claude/ux-spec-review.config.md`, then `.claude/ux-spec-review.config.json`.
    It declares, for this project: where specs live and how to read them
    (`specPaths`, language source), where project UX decision rules live
-   (`domainRules`), where any deep knowledge base lives (`knowledgeBase`), the
-   names of sibling design/architecture skills (`siblingSkills`), and what to do
-   after GO/NO-GO (`nextPhase`). **Load if present.**
-3. **Project domain rules & knowledge base** — the files the adapter's
-   `domainRules` / `knowledgeBase` point to (resolve under `${CLAUDE_PROJECT_DIR}`
-   or as the adapter specifies). Load `domainRules` fully — they encode the
-   project's non-negotiable UX decisions and override the generic checklist on
-   any overlap. Load `knowledgeBase` docs selectively — only those relevant to
-   the issues under review.
+   (`domainRules`), any *additional* project knowledge base to consult
+   (`knowledgeBase`, optional — the bundled base above already ships the generic
+   evidence), the names of sibling design/architecture skills (`siblingSkills`),
+   and what to do after GO/NO-GO (`nextPhase`). **Load if present.**
+4. **Project domain rules & any project knowledge base** — the files the
+   adapter's `domainRules` / `knowledgeBase` point to (resolve under
+   `${CLAUDE_PROJECT_DIR}` or as the adapter specifies). Load `domainRules`
+   fully — they encode the project's non-negotiable UX decisions and override
+   the generic checklist *and* the bundled knowledge base on any overlap. Load
+   any project `knowledgeBase` docs selectively — only those relevant to the
+   issues under review.
 
 **Graceful degradation (generic mode)**: If no adapter config exists, run on the
-checklist alone. Treat the skill argument as a path to a spec file (or a
-directory of spec docs); if that resolves nothing, ask the user for the spec
-location. Say in the summary that you ran generic-only because no project
-adapter was found — project-specific rules were not applied.
+checklist plus the bundled knowledge base. Treat the skill argument as a path to
+a spec file (or a directory of spec docs); if that resolves nothing, ask the
+user for the spec location. Say in the summary that you ran generic-only because
+no project adapter was found — project-specific rules were not applied.
 
 ## Execution Steps
 
